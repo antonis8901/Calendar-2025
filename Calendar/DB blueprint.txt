@@ -1,0 +1,9 @@
+CREATE TABLE "calendar" (
+	"ID"	INTEGER,
+	"month"	TEXT NOT NULL,
+	"day"	TEXT NOT NULL,
+	"time"	TEXT NOT NULL,
+	"notes"	TEXT,
+	PRIMARY KEY("ID" AUTOINCREMENT),
+	UNIQUE("month","day","time")
+);
